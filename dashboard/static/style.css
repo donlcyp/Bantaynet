@@ -1211,6 +1211,19 @@ select.form-control option {
   margin-bottom: 0.25rem;
   overflow-wrap: anywhere;
   word-break: break-word;
+  min-width: 0;
+}
+
+.info-list .badge {
+  white-space: normal;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-align: left;
+  line-height: 1.35;
+}
+
+.info-list .badge-mitre {
+  border-radius: 12px;
 }
 
 .evidence-packet-row {
